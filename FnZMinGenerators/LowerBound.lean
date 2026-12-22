@@ -7,9 +7,9 @@ public import Mathlib
 /-!
 # A lower bound for the number of generators of a positive cone
 
-Lemma 4.1 of Hang Lu Su, *The minimum number of generators of a positive cone in Fₙ × ℤ*, an
-addendum to *Finitely generated positive cones in Fₙ × ℤ* (arXiv:2608.31103): if a positive
-cone of a group `G` is generated as a semigroup by a finite
+Lemma 4.1 of Hang Lu Su, *The minimum number of generators of a positive cone in Fₙ × ℤ*
+(hexagon:2612.06051v1), an addendum to *Finitely generated positive cones in Fₙ × ℤ*
+(arXiv:2608.31103): if a positive cone of a group `G` is generated as a semigroup by a finite
 set `S`, and `G` has a homomorphism to a rational vector space of dimension `r ≥ 2` whose image
 spans, then `S` has at least `r + 1` elements.
 

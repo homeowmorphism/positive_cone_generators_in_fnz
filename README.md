@@ -1,7 +1,8 @@
 # The number of generators of a positive cone of Fₙ × ℤ
 
 This Lean 4/Mathlib project proves the last assertion of Theorem 1.1 of
-Hang Lu Su's *The minimum number of generators of a positive cone in Fₙ × ℤ*,
+Hang Lu Su's
+[*The minimum number of generators of a positive cone in Fₙ × ℤ*](https://hexagonmath.org/2612.06051v1),
 an addendum to
 [*Finitely generated positive cones in Fₙ × ℤ*](https://arxiv.org/abs/2608.31103):
 the minimum number of semigroup generators of a positive cone of `Fₙ × ℤ` is

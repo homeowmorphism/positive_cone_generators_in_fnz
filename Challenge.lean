@@ -8,9 +8,9 @@ public import Mathlib
 # Palomar statements: the number of generators of a positive cone of Fₙ × ℤ
 
 These statements formalize Theorem 1.1 of Hang Lu Su, *The minimum number of
-generators of a positive cone in Fₙ × ℤ*, an addendum to *Finitely generated
-positive cones in Fₙ × ℤ* (arXiv:2608.31103): the minimum number of semigroup
-generators of a positive cone of Fₙ × ℤ is n + 2.
+generators of a positive cone in Fₙ × ℤ* (hexagon:2612.06051v1), an addendum to
+*Finitely generated positive cones in Fₙ × ℤ* (arXiv:2608.31103): the minimum
+number of semigroup generators of a positive cone of Fₙ × ℤ is n + 2.
 This module specifies the claims using only Mathlib and the definition below.
 The corresponding proofs are in `Solution.lean`.
 -/
