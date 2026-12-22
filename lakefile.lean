@@ -18,10 +18,7 @@ lean_lib F2ZPositiveCone where
 -- The n+2 generators of the restricted cone, for every even rank (written 2n).
 lean_lib F2nZPositiveCone where
 
+-- FnZMinGenerators.Challenge and FnZMinGenerators.Solution are the Comparator modules.
+-- The library root does not import them: Challenge deliberately contains proof holes.
 @[default_target]
 lean_lib FnZMinGenerators where
-
--- Comparator builds these separately: Challenge deliberately contains proof holes.
-lean_lib Challenge where
-
-lean_lib Solution where

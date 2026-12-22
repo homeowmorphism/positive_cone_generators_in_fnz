@@ -63,7 +63,7 @@ def main():
     names = {name for name in names if not {".git", ".lake"}.intersection(name.parts)
              and ((ROOT / name).exists() or (ROOT / name).is_symlink())}
     required = {"lean-toolchain", "lake-manifest.json", "formalization.yaml", "comparator.json",
-                "Challenge.lean", "Solution.lean"}
+                "FnZMinGenerators/Challenge.lean", "FnZMinGenerators/Solution.lean"}
     for name in sorted(required):
         if pathlib.Path(name) not in names:
             errors.append(f"missing Git-visible required file: {name}")
@@ -105,7 +105,7 @@ def main():
                     errors.append(f"{name}: {lines} physical lines exceed 10000")
                 if path.name != "lakefile.lean" and not module_header(source):
                     errors.append(f"{name}: missing leading module command")
-                if name == pathlib.Path("Challenge.lean") and (lines > 1000 or len(data) > 100 * 1024):
+                if name == pathlib.Path("FnZMinGenerators/Challenge.lean") and (lines > 1000 or len(data) > 100 * 1024):
                     errors.append("Challenge.lean exceeds 1000 lines or 100 KiB")
     if total_bytes > 500 * 1024 * 1024:
         errors.append("submitted files exceed 500 MiB")

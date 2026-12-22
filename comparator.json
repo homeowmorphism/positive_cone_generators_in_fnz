@@ -1,6 +1,6 @@
 {
-  "challenge_module": "Challenge",
-  "solution_module": "Solution",
+  "challenge_module": "FnZMinGenerators.Challenge",
+  "solution_module": "FnZMinGenerators.Solution",
   "theorem_names": [
     "Palomar.card_ge_of_isPositiveCone",
     "Palomar.exists_isPositiveCone_card_eq"

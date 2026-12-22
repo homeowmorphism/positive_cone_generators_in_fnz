@@ -10,7 +10,7 @@ the minimum number of semigroup generators of a positive cone of `Fₙ × ℤ` i
 
 ## Submitted statements
 
-[Challenge.lean](Challenge.lean) states two claims using Mathlib and one
+[Challenge.lean](FnZMinGenerators/Challenge.lean) states two claims using Mathlib and one
 explicit definition. A strict positive cone is a subsemigroup excluding the
 identity such that every nonidentity element or its inverse belongs to it.
 Generation uses `Subsemigroup.closure`, so products are nonempty.
@@ -26,10 +26,12 @@ Generation uses `Subsemigroup.closure`, so products are nonempty.
     IsPositiveCone (Subsemigroup.closure (S : Set _))
 ```
 
-[Solution.lean](Solution.lean) repeats the definition and proves both claims
+[Solution.lean](FnZMinGenerators/Solution.lean) repeats the definition and proves both claims
 from the library. It does not import the Challenge. The Challenge's two
 deliberate `sorry` declarations are statement placeholders for Comparator;
-[comparator.json](comparator.json) selects their proved counterparts.
+[comparator.json](comparator.json) selects their proved counterparts. Both
+modules sit under `FnZMinGenerators/` because the dependency also has root
+modules named `Challenge` and `Solution`.
 
 The second statement is weaker than Theorem 1.1(1) of the addendum. It says
 that some positive cone has `n + 2` generators. It does not say that this cone

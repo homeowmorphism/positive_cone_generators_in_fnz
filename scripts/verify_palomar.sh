@@ -68,8 +68,9 @@ try:
     }
     if set(config) - supported:
         raise ValueError(f"unsupported fields: {', '.join(sorted(set(config) - supported))}")
-    if config.get("challenge_module") != "Challenge" or config.get("solution_module") != "Solution":
-        raise ValueError("this script expects the Challenge and Solution modules")
+    if (config.get("challenge_module") != "FnZMinGenerators.Challenge"
+            or config.get("solution_module") != "FnZMinGenerators.Solution"):
+        raise ValueError("this script expects FnZMinGenerators.Challenge and FnZMinGenerators.Solution")
     allowed = {"propext", "Quot.sound", "Classical.choice"}
     axioms = config.get("permitted_axioms")
     if not isinstance(axioms, list) or any(not isinstance(x, str) or x not in allowed for x in axioms):
@@ -96,7 +97,7 @@ config["external_kernels"] = {
 lean_names = ", ".join("`" + name for name in names)
 lean_axioms = ", ".join("`" + name for name in axioms)
 (destination / "AxiomAudit.lean").write_text(f"""module
-import all Solution
+import all FnZMinGenerators.Solution
 import Lean.Util.CollectAxioms
 
 open Lean Elab Command in
@@ -113,7 +114,7 @@ run_cmd do
 """)
 PY
 
-lake build F2ZPositiveCone F2nZPositiveCone FnZMinGenerators Challenge Solution
+lake build F2ZPositiveCone F2nZPositiveCone FnZMinGenerators FnZMinGenerators.Challenge FnZMinGenerators.Solution
 lake env lean "$check_dir/AxiomAudit.lean"
 if [[ "$build_only" == true ]]; then
   echo "Local structure, build, and theorem axiom checks passed. Full hosted verification is still required."

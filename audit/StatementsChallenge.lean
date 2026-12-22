@@ -1,6 +1,6 @@
 module
 
-import Challenge
+import FnZMinGenerators.Challenge
 set_option pp.all true
 #print Palomar.IsPositiveCone
 #check @Palomar.card_ge_of_isPositiveCone

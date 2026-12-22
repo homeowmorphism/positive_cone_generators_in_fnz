@@ -1,6 +1,6 @@
 module
 
-import Solution
+import FnZMinGenerators.Solution
 
 /-! Axiom audit of the two submitted theorems and of the library results they use.
 Every line printed below must list only `propext`, `Classical.choice` and `Quot.sound`. -/
