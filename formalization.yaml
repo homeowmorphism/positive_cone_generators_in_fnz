@@ -67,7 +67,10 @@ sources:
     note: >-
       Source of the seven generators of the cone of F₂ × ℤ and of their
       coordinates, which F2ZPositiveCone proves. No claim is made about the
-      paper's results on formal languages.
+      paper's results on formal languages. This paper has a single author,
+      as its arXiv listing and its title page show. It is a different paper
+      from arXiv:2104.04475 (Regular left-orders on groups, by Yago Antolín,
+      Cristóbal Rivas and Hang Lu Su), which this project does not cite.
 
   - title: On braid groups
     authors: [T. V. Dubrovina, N. I. Dubrovin]
