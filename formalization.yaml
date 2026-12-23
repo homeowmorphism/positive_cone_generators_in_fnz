@@ -80,11 +80,14 @@ sources:
       dependency and is not reproduced here.
 
 related_formalizations:
-  - id: https://github.com/homeowmorphism/finitely-generated-positive-cones-in-fnz
+  - id: PALOMAR-2026-10-12-000004
     relationship: builds-on
     note: >-
       Formalization of Theorem 1.1 and Corollary 1.2 of arXiv:2608.31103,
-      pinned at commit 20bfd7cb2abb773f2426af11cd0217b415f7497b. This
+      registered in the Palomar Registry (version 1). Its repository is
+      https://github.com/homeowmorphism/finitely-generated-positive-cones-in-fnz,
+      and this project pins it at the registered commit
+      20bfd7cb2abb773f2426af11cd0217b415f7497b. This
       repository imports its proof that ⟨a, b⟩⁺ is a positive cone of
       ⟨a, b | ba²b = a⟩. The modules of F2ZPositiveCone and
       F2nZPositiveCone that are adapted from it say so in their headers.
@@ -168,12 +171,19 @@ fidelity:
     would put the whole subgroup tower into the Challenge. The library
     proves the stronger form as FnZMinGenerators.isPositiveCone_closure_S
     together with F2nZPositiveCone.posGen_S. The generation proof differs
-    in presentation from the addendum's Proposition 3.2. It indexes cosets
-    by vertices of the cover and works in explicit free coordinates of
-    F_2n × ℤ, and it certifies the closure by a scanning procedure whose
-    completeness is proved by the same five phases. The addendum indexes
-    cosets by position modulo n − 1 and writes generators as words in a and
-    b. The two libraries write the rank as 2n. They contain an earlier lower
+    in presentation from the addendum's Proposition 3.2 and, like it,
+    treats rank two separately. For F_2 × ℤ no scan is run: of the seven
+    generators taken from arXiv:1905.13001,
+    F2ZPositiveCone.T_subset_posGen_S recovers the three discarded ones
+    from the four retained ones by three explicit product identities. For
+    even ranks at least four, F2nZPositiveCone
+    indexes cosets by vertices of the cover and works in explicit free
+    coordinates of F_2n × ℤ, and it certifies the closure by a scanning
+    procedure whose completeness is proved in five phases
+    (F2nZPositiveCone.Upper.five_phases), which correspond to the five
+    steps of the addendum's proof. The addendum indexes cosets by position
+    modulo n − 1 and writes generators as words in a and b. The two
+    libraries write the rank as 2n. They contain an earlier lower
     bound for the single cone, proved from the surjectivity of its
     abelianisation (the addendum's Proposition 5.4); the submitted lower
     bound does not use it. The two projects define ⟨a, b | ba²b = a⟩

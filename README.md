@@ -56,8 +56,16 @@ The only change is the file header: 29 files that were not Lean modules now
 begin with `module`, use `public import`, and open an
 `@[expose] public section`.
 
+`posGen_S` treats rank two separately, as the addendum does. For `F₂ × ℤ` it
+uses `F2ZPositiveCone.T_subset_posGen_S`, which recovers three of the seven
+generators from the other four by explicit product identities. For even ranks
+at least four it uses the five-phase scan of
+[F2nZPositiveCone/Upper.lean](F2nZPositiveCone/Upper.lean).
+
 `Existence.lean` joins them to the
-[formalization of arXiv:2608.31103](https://github.com/homeowmorphism/finitely-generated-positive-cones-in-fnz).
+[formalization of arXiv:2608.31103](https://github.com/homeowmorphism/finitely-generated-positive-cones-in-fnz),
+registered in the Palomar Registry as
+[PALOMAR-2026-10-12-000004](https://palomar-registry.org/entry?id=PALOMAR-2026-10-12-000004&version=1).
 The two projects define `Γ₂ = ⟨a, b | ba²b = a⟩` separately, so it moves the
 base-cone theorem across the evident pair of homomorphisms, then restricts it
 to `K` and transports it to `F₂ₖ × ℤ`.
